@@ -1,0 +1,6 @@
+{
+  "name": "G.W. (Guild Work)",
+  "description": "Plataforma que conecta empresas a freelancers por meio de missões.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
